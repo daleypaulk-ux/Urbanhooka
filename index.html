@@ -760,7 +760,7 @@
         We specialize in the American funnel heating device — the chillam — which makes every bowl super smooth. Pair that with our ice-based hose technology and you've got a hookah experience unlike anything else in KC.
       </p>
       <p>
-        Plus a full cigar selection, Indian chai tea, Turkish coffee, and a vibe that keeps the night going until 5AM on weekends. No rush. No limits.
+        Plus a full cigar selection, Indian chai tea, Turkish coffee, and a vibe that keeps the night going until 4–5AM on weekends. No rush. No limits.
       </p>
     </div>
   </div>
@@ -793,7 +793,7 @@
     <div class="spec-card reveal" style="transition-delay:0.3s">
       <div class="spec-icon">🕐</div>
       <div class="spec-title">Open Until 5AM</div>
-      <p class="spec-desc">Thursday through Sunday we're open until 5AM. Because the best conversations don't follow a curfew.</p>
+      <p class="spec-desc">Thursday through Saturday until 5AM, Sunday until 4AM. Because the best conversations don't follow a curfew.</p>
     </div>
   </div>
 </section>
@@ -870,8 +870,8 @@
     <div class="s-rule"></div>
     <div class="hours-grid" id="hoursGrid"></div>
     <div class="hours-notes">
-      <div class="hours-note"><div class="hours-note-dot"></div><span><strong style="color:var(--text)">Open 7 days a week</strong> — doors open at 2:00 PM every day, no exceptions.</span></div>
-      <div class="hours-note"><div class="hours-note-dot"></div><span><strong style="color:var(--text)">Late Night Thu–Sun</strong> — we stay open until 5:00 AM. The later it gets, the better the vibe.</span></div>
+      <div class="hours-note"><div class="hours-note-dot"></div><span><strong style="color:var(--text)">Open 7 days a week</strong> — doors open at 5:00 PM every day, no exceptions.</span></div>
+      <div class="hours-note"><div class="hours-note-dot"></div><span><strong style="color:var(--text)">Late Night Thu–Sun</strong> — Thu/Fri/Sat until 5:00 AM, Sun until 4:00 AM. The later it gets, the better the vibe.</span></div>
       <div class="hours-note"><div class="hours-note-dot"></div><span><strong style="color:var(--text)">Walk-ins welcome</strong> — no reservation needed, but groups of 6+ should call ahead: <strong style="color:var(--text)">(913) 313-1928</strong></span></div>
       <div class="hours-note"><div class="hours-note-dot"></div><span><strong style="color:var(--text)">Last bowl</strong> is served 30 minutes before close. Arrive early to lock in your session.</span></div>
     </div>
@@ -982,13 +982,13 @@
 
   // Hours
   const hoursData = [
-    { day: 'Monday',    open: '2:00 PM', close: '3:00 AM', tag: null },
-    { day: 'Tuesday',   open: '2:00 PM', close: '3:00 AM', tag: null },
-    { day: 'Wednesday', open: '2:00 PM', close: '3:00 AM', tag: null },
-    { day: 'Thursday',  open: '2:00 PM', close: '5:00 AM', tag: 'Late Night' },
-    { day: 'Friday',    open: '2:00 PM', close: '5:00 AM', tag: 'Late Night' },
-    { day: 'Saturday',  open: '2:00 PM', close: '5:00 AM', tag: 'Late Night' },
-    { day: 'Sunday',    open: '2:00 PM', close: '5:00 AM', tag: 'Late Night' },
+    { day: 'Monday',    open: '5:00 PM', close: '3:00 AM', tag: null },
+    { day: 'Tuesday',   open: '5:00 PM', close: '3:00 AM', tag: null },
+    { day: 'Wednesday', open: '5:00 PM', close: '3:00 AM', tag: null },
+    { day: 'Thursday',  open: '5:00 PM', close: '5:00 AM', tag: 'Late Night' },
+    { day: 'Friday',    open: '5:00 PM', close: '5:00 AM', tag: 'Late Night' },
+    { day: 'Saturday',  open: '5:00 PM', close: '5:00 AM', tag: 'Late Night' },
+    { day: 'Sunday',    open: '5:00 PM', close: '4:00 AM', tag: 'Late Night' },
   ];
   const todayName = ['Sunday','Monday','Tuesday','Wednesday','Thursday','Friday','Saturday'][new Date().getDay()];
   const grid = document.getElementById('hoursGrid');
